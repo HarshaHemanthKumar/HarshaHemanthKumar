@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Harsha Hemanth Kumar, System Designer from Bangalore" />
 
-<a href="https://www.linkedin.com/in/hk3303"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/hk3202"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/mr.hk_3202/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <img src="https://komarev.com/ghpvc/?username=HarshaHemanthKumar&style=for-the-badge&color=6f42c1&label=VISITORS" alt="Profile views" />
 
